@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { Home, LogOut, Building2, Kanban, Sparkles, LayoutList, FileText } from 'lucide-react'
+import { Home, LogOut, Building2, Kanban, Sparkles, LayoutList, FileText, PhoneCall } from 'lucide-react'
 import { useLogout, useAuthStore } from '@shared'
 import {
   Sidebar,
@@ -22,6 +22,7 @@ const navItems = [
   { href: '/leads', icon: LayoutList, label: 'Leads' },
   { href: '/scan', icon: Sparkles, label: 'AI Scanner' },
   { href: '/scripts', icon: FileText, label: 'Scripts' },
+  { href: '/dial', icon: PhoneCall, label: 'Dial' },
 ]
 
 export function AppSidebar() {
